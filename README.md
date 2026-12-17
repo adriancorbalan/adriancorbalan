@@ -126,37 +126,37 @@ Auto-synced every 6h from Steam — latest updates from my published titles.
 
 
 <!-- DEVLOGS:START -->
-#### 🪐 [Mars Clicker — Update 0.6.3](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1837955055357247)
-<sub>**Mars Clicker** · Jul 10, 2026</sub>
+#### 🪐 [Mars Clicker v1.2: Dark Matter bonus, UI changes and more!](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128772)
+<sub>**Mars Clicker** · Dec 14, 2026</sub>
 
-> Hello again! 👋First of all, I’d like to thank you for the warm reception the demo has received – you lot are brilliant. I’ve spent the last few days making…
+> Hi! Here's patch 1.2, with some interesting tweaks.A smoother startI've flattened the early-game curve, so the opening should feel less tedious for new…
 
-#### 🪐 [Mars Clicker Demo is out!](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165571345)
-<sub>**Mars Clicker** · Jul 03, 2026</sub>
+#### 🪐 [Colony Log #1 – What's coming to the colony](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004574)
+<sub>**Mars Clicker** · Dec 01, 2026</sub>
 
-> Hello everyone! 👋I’m thrilled to announce that the Mars Clicker demo is now live! 🎉🕹️ Download the free demo: At last, you can play a small section of the…
+> Hi! Time on Mars doesn't stop for me. Since launch, I've kept working on Mars Clicker's core to address the small issues you've been flagging. Here's what I've…
 
-#### 🪐 [Development Blog: Mars Clicker is taking shape!](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832700592788125)
-<sub>**Mars Clicker** · May 14, 2026</sub>
+#### 🪐 [Mars Clicker v1.1: Crystal Fixes & Refinery Upgrades](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110431660)
+<sub>**Mars Clicker** · Nov 20, 2026</sub>
 
-> Hello explorers! 👋Mars Clicker is taking shape — and there's big newsIt's been a while since the last devlog, but it hasn't been quiet time. A lot has changed…
+> Hi! 👋Well, things go wrong sometimes, but that's why I'm here! I’ve fixed several issues that you’ve reported via the community. I’ve also implemented some QoL…
 
-#### 🚀 [Security & Maintenance Update](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1819386365104902)
-<sub>**Space Battle** · Dec 23, 2025</sub>
+#### 🚀 [From Space Battle to Mars: my new game is out!](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110423287)
+<sub>**Space Battle** · Nov 18, 2026</sub>
 
-> Hello again pilots! Maintenance UpdateThis update applies recent Unity security patches to keep Space Battle stable and secure. If you experience any issues…
+> Mars Clicker is out now!Hello everyone! First of all, thank you to all the Space Battle players. It’s been a long time since I released something new, but at…
 
-#### 🚀 [Patch 1.6](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1801617199416734)
-<sub>**Space Battle** · Jun 06, 2025</sub>
+#### 🚀 [Space Battle Demo Now Available!](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228677571)
+<sub>**Space Battle** · Aug 25, 2026</sub>
 
-> Hello again pilots!We are back with a new update. Once again we are improving the core of the game. I wanted to restructure certain basics and with that add…
+> Space Battle Demo Is Here!Got 5 minutes? That's all it takes to try Space Battle for free, right now. Two game modes, one demoMain Game — Hold the line and…
 
-#### 🚀 [Development Blog: Recalibration.](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1800357164562521)
-<sub>**Space Battle** · May 27, 2025</sub>
+#### 🚀 [Performance & Localization Update](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228672140)
+<sub>**Space Battle** · Aug 22, 2026</sub>
 
-> Hello pilots! Updates for Space Battle continue. There are still a few tweaks to go before version 1.6 is complete, but here's a sneak preview.
+> Hello again pilots! 👋Update 1.6.4 is now live for Space Battle, focused on performance, localization, and demo improvements.Patch notesAdditionsAdded Latin…
 
-<sub>_Last sync: 2026-07-24 01:42 UTC_</sub>
+<sub>_Last sync: 2026-12-17 20:53 UTC_</sub>
 <!-- DEVLOGS:END -->
 
 ## 🤝 Let's Connect
